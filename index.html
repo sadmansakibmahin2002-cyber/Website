@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08121d">
+  <meta name="description" content="Md Sadman Sakib Mahin is a full-stack web developer and MSc CSE student in Dhaka, Bangladesh. Explore PHP/MySQL applications, explainable AI research, projects, and experience.">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Md Sadman Sakib Mahin | Full-Stack Developer & ML Researcher">
+  <meta property="og:description" content="Building practical web applications and exploring explainable machine learning. Projects, research, experience and contact.">
+  <meta property="og:image" content="https://sadmansakibmahin2002-cyber.github.io/portfolio/assets/images/profile.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Md Sadman Sakib Mahin">
+  <title>Md Sadman Sakib Mahin | Full-Stack Developer & ML Researcher</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("mahin-portfolio-theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+        document.documentElement.setAttribute("data-bs-theme", savedTheme);
+      }
+    } catch (error) { /* Storage access can be restricted; dark is the default. */ }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Md Sadman Sakib Mahin",
+    "description": "Full-stack developer and MSc CSE student researching machine learning and explainable AI.",
+    "email": "mailto:sadmansakibmahin2002@gmail.com",
+    "homeLocation": {"@type": "Place", "name": "Uttara, Dhaka, Bangladesh"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "IUBAT"},
+    "affiliation": [
+      {"@type": "CollegeOrUniversity", "name": "Jahangirnagar University"},
+      {"@type": "Organization", "name": "Brilliancy Research"}
+    ],
+    "sameAs": [
+      "https://github.com/sadmansakibmahin2002-cyber",
+      "https://www.linkedin.com/in/sadman-sakib-26762a378/"
+    ]
+  }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-xl navbar-main" aria-label="Main navigation">
+      <div class="container site-container">
+        <a class="navbar-brand brand" href="#home" aria-label="Mahin — go to home">
+          <span class="brand-mark">SM<span>.</span></span>
+          <span class="brand-caption">sadman sakib mahin</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-xl-3 nav-actions">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle dark and light mode">
+            <i class="bi bi-sun" id="themeIcon" aria-hidden="true"></i>
+          </button>
+          <a href="#contact" class="btn btn-accent btn-small d-none d-sm-inline-flex">Let's talk <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <button class="navbar-toggler menu-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse justify-content-center order-xl-2" id="siteNav">
+          <ul class="navbar-nav align-items-xl-center nav-links">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero-section section-space" id="home" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container site-container position-relative">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="hero-copy">
+              <div class="eyebrow hero-eyebrow"><span class="status-dot"></span> HELLO, I'M MAHIN <span class="eyebrow-line"></span> DHAKA, BANGLADESH</div>
+              <h1 id="hero-title">Building useful software.<br><span class="gradient-text">Making data meaningful.</span></h1>
+              <p class="hero-role"><span class="role-marker">&lt;/&gt;</span> Full-Stack Web Developer <span class="role-separator">/</span> Applied ML Researcher</p>
+              <p class="hero-description">I’m <strong>Md Sadman Sakib Mahin</strong>, a CSE graduate and current MSc student at Jahangirnagar University. I build PHP/MySQL web applications and contribute to research in explainable machine learning, with experience in development, problem-solving and collaborative delivery.</p>
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-accent btn-main">Explore my work <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                <a href="assets/Md_Sadman_Sakib_Mahin_CV.pdf" class="btn btn-outline-custom btn-main" download="Md_Sadman_Sakib_Mahin_CV.pdf"><i class="bi bi-download" aria-hidden="true"></i> Download CV</a>
+              </div>
+              <div class="hero-socials" aria-label="Professional links">
+                <a href="https://github.com/sadmansakibmahin2002-cyber" target="_blank" rel="noopener noreferrer" aria-label="Visit my GitHub profile"><i class="bi bi-github"></i></a>
+                <a href="mailto:sadmansakibmahin2002@gmail.com" aria-label="Email me"><i class="bi bi-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/sadman-sakib-26762a378/" target="_blank" rel="noopener noreferrer" aria-label="Visit my LinkedIn profile"><i class="bi bi-linkedin"></i></a>
+                <span class="social-divider" aria-hidden="true"></span>
+                <span class="social-label">CONNECT WITH ME</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-visual" aria-label="Developer profile highlights">
+              <div class="orbit orbit-one" aria-hidden="true"></div>
+              <div class="orbit orbit-two" aria-hidden="true"></div>
+              <div class="floating-chip floating-chip-top"><span class="chip-icon"><i class="bi bi-code-slash"></i></span><span>Full-stack<br><strong>Development</strong></span></div>
+              <div class="editor-card">
+                <div class="editor-toolbar">
+                  <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <span>about-me.js</span>
+                  <i class="bi bi-three-dots" aria-hidden="true"></i>
+                </div>
+                <div class="editor-body">
+                  <div class="editor-line"><span class="line-number">01</span><span class="code-purple">const</span> <span class="code-plain">developer</span> <span class="code-muted">=</span> <span class="code-muted">{</span></div>
+                  <div class="editor-line"><span class="line-number">02</span> &nbsp; <span class="code-blue">name</span><span class="code-muted">:</span> <span class="code-green">"Mahin"</span><span class="code-muted">,</span></div>
+                  <div class="editor-line"><span class="line-number">03</span> &nbsp; <span class="code-blue">focus</span><span class="code-muted">:</span> <span class="code-green">"Web + ML"</span><span class="code-muted">,</span></div>
+                  <div class="editor-line"><span class="line-number">04</span> &nbsp; <span class="code-blue">stack</span><span class="code-muted">:</span> <span class="code-muted">[</span></div>
+                  <div class="editor-line"><span class="line-number">05</span> &nbsp; &nbsp; <span class="code-green">"PHP"</span><span class="code-muted">,</span> <span class="code-green">"MySQL"</span><span class="code-muted">,</span></div>
+                  <div class="editor-line"><span class="line-number">06</span> &nbsp; &nbsp; <span class="code-green">"JavaScript"</span><span class="code-muted">,</span></div>
+                  <div class="editor-line"><span class="line-number">07</span> &nbsp; &nbsp; <span class="code-green">"Python"</span></div>
+                  <div class="editor-line"><span class="line-number">08</span> &nbsp; <span class="code-muted">],</span></div>
+                  <div class="editor-line"><span class="line-number">09</span> &nbsp; <span class="code-blue">curiosity</span><span class="code-muted">:</span> <span class="code-green">"∞"</span></div>
+                  <div class="editor-line"><span class="line-number">10</span><span class="code-muted">};</span><span class="cursor-block" aria-hidden="true"></span></div>
+                </div>
+                <div class="editor-bottom"><span><i class="bi bi-check-circle-fill"></i> Ready to create</span><span>UTF-8 &nbsp; JS</span></div>
+              </div>
+              <div class="floating-chip floating-chip-bottom"><span class="chip-icon chip-icon-purple"><i class="bi bi-cpu"></i></span><span>Machine Learning<br><strong>&amp; Research</strong></span></div>
+              <div class="visual-accent" aria-hidden="true">01 / 06</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats row g-3" aria-label="Portfolio at a glance">
+          <div class="col-6 col-sm-4"><div class="stat-item"><span class="stat-number">06</span><span class="stat-label">Projects documented</span></div></div>
+          <div class="col-6 col-sm-4"><div class="stat-item"><span class="stat-number">01</span><span class="stat-label">IEEE Conference Paper</span></div></div>
+          <div class="col-6 col-sm-4"><div class="stat-item"><span class="stat-number">02</span><span class="stat-label">Professional Roles</span></div></div>
+        </div>
+        <a href="#about" class="scroll-indicator"><span class="scroll-mouse" aria-hidden="true"></span> SCROLL TO EXPLORE <i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about" aria-labelledby="about-title">
+      <div class="container site-container">
+        <div class="row gx-xl-5 gy-4 align-items-start">
+          <div class="col-lg-5 reveal">
+            <p class="section-kicker"><span>01</span> / ABOUT ME</p>
+            <h2 class="section-title" id="about-title">Curious by nature.<br><span class="gradient-text">Practical by design.</span></h2>
+            <div class="about-profile">
+              <img
+                src="https://sadmansakibmahin2002-cyber.github.io/portfolio/assets/images/profile.jpeg"
+                alt="Portrait of Md Sadman Sakib Mahin wearing a white shirt and tie"
+                loading="lazy" decoding="async" width="144" height="182"
+                >
+              <div class="portrait-fallback" hidden aria-hidden="true">SM<span>.</span></div>
+              <div class="about-profile-label"><strong>Md Sadman Sakib Mahin</strong><span>Developer · Researcher · MSc Student</span><small>Uttara, Dhaka, Bangladesh</small></div>
+            </div>
+          </div>
+          <div class="col-lg-7 reveal">
+            <p class="lead-text">I enjoy the intersection of <em>software engineering, problem-solving, and research.</em></p>
+            <p class="body-text">My background combines practical software development with academic machine-learning research. At Softdeft, I worked on PHP/MySQL applications, authentication, user profiles, database integration, testing and debugging.</p>
+            <p class="body-text">I’m currently pursuing an MSc in Computer Science and Engineering at Jahangirnagar University and serving as a Research Communication Intern at Brilliancy Research. I value careful analysis, clear communication, teamwork and continuous learning.</p>
+            <div class="about-points row g-3">
+              <div class="col-sm-6"><div class="about-point"><i class="bi bi-layers"></i><div><strong>End-to-end thinking</strong><span>Frontends, backends &amp; databases</span></div></div></div>
+              <div class="col-sm-6"><div class="about-point"><i class="bi bi-lightbulb"></i><div><strong>Research mindset</strong><span>Data analysis &amp; machine learning</span></div></div></div>
+              <div class="col-sm-6"><div class="about-point"><i class="bi bi-people"></i><div><strong>Team collaboration</strong><span>Communication &amp; shared delivery</span></div></div></div>
+              <div class="col-sm-6"><div class="about-point"><i class="bi bi-geo-alt"></i><div><strong>Based in</strong><span>Uttara, Dhaka, Bangladesh</span></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container site-container">
+        <div class="row align-items-end section-heading-row gy-4">
+          <div class="col-lg-7 reveal">
+            <p class="section-kicker"><span>02</span> / SELECTED WORK</p>
+            <h2 class="section-title" id="projects-title">Ideas, built into <span class="gradient-text">working systems.</span></h2>
+            <p class="section-subtitle">Five web applications and one embedded system span education, shopping, matchmaking and community services.</p>
+          </div>
+          <div class="col-lg-5 reveal">
+            <div class="filter-bar" aria-label="Filter projects">
+              <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All projects <span>06</span></button>
+              <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web apps</button>
+              <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems</button>
+              
+            </div>
+          </div>
+        </div>
+
+        <p id="projectFilterStatus" class="visually-hidden" aria-live="polite">6 projects shown.</p>
+        <div class="row g-4 projects-grid">
+          <div class="col-md-6 col-xl-4 project-item reveal" data-category="web">
+            <article class="project-card project-featured h-100">
+              <div class="project-art art-matrimony">
+                <span class="project-number">PROJECT / 01</span>
+                <img class="project-preview" src="assets/image/matrymony.png" alt="PerfectMatch matrimony website interface">
+              </div>
+              <div class="project-content"><div class="project-topline"><span class="project-category">FULL-STACK WEB APPLICATION</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></div><h3>Matrimony Management System</h3><p>A database-driven matchmaking platform with authentication, member profiles, advanced search, and an admin dashboard.</p><div class="tag-list"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/MatryMony_Website" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><button class="project-details" type="button" data-project="matrimony" data-bs-toggle="modal" data-bs-target="#projectModal">View project details <i class="bi bi-arrow-right"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item reveal" data-category="web">
+            <article class="project-card h-100">
+              <div class="project-art art-blood">
+                <span class="project-number">PROJECT / 02</span><img class="project-preview" src="assets/image/blood.png" alt="LifeLine blood bank dashboard and available stock">
+              </div>
+              <div class="project-content"><div class="project-topline"><span class="project-category">WEB APPLICATION</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></div><h3>Blood Donation Management System</h3><p>A donor database and blood group/location search to help connect donors with those in need.</p><div class="tag-list"><span>PHP</span><span>MySQL</span><span>Database Design</span></div><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/Blood_bank_management_system" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><button class="project-details" type="button" data-project="blood" data-bs-toggle="modal" data-bs-target="#projectModal">View project details <i class="bi bi-arrow-right"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item reveal" data-category="web">
+            <article class="project-card h-100">
+              <div class="project-art art-student">
+                <span class="project-number">PROJECT / 03</span><img class="project-preview" src="assets/image/student.png" alt="Student Desk school management dashboard">
+              </div>
+              <div class="project-content"><div class="project-topline"><span class="project-category">WEB APPLICATION</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></div><h3>Student Management System</h3><p>A student information system with grade records, automated CGPA calculations, PDF reports, and charts.</p><div class="tag-list"><span>PHP</span><span>MySQL</span><span>Reporting</span></div><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/Student_management_system" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><button class="project-details" type="button" data-project="student" data-bs-toggle="modal" data-bs-target="#projectModal">View project details <i class="bi bi-arrow-right"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item reveal" data-category="web">
+            <article class="project-card h-100">
+              <div class="project-art art-course"><span class="project-number">PROJECT / 04</span><img class="project-preview" src="assets/image/course.png" alt="Courseflow course management dashboard"></div>
+              <div class="project-content"><div class="project-topline"><span class="project-category">FULL-STACK WEB APPLICATION</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></div><h3>Course Management System</h3><p>Led development of a course and enrollment management platform, coordinating the frontend-backend integration.</p><div class="tag-list"><span>HTML / CSS</span><span>PHP</span><span>MySQL</span></div><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/Course_management_system" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><button class="project-details" type="button" data-project="course" data-bs-toggle="modal" data-bs-target="#projectModal">View project details <i class="bi bi-arrow-right"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item reveal" data-category="web">
+            <article class="project-card h-100">
+              <div class="project-art art-online">
+                <span class="project-number">PROJECT / 05</span><img class="project-preview" src="assets/image/online.png" alt="Freshcart online grocery storefront">
+              </div>
+              <div class="project-content"><div class="project-topline"><span class="project-category">ONLINE SHOPPING STOREFRONT</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></div><h3>Online Grocery Store</h3><p>A fresh grocery storefront concept with product discovery, delivery information, and a shopping basket.</p><div class="tag-list"><span>E-commerce UI</span><span>Product Search</span><span>Shopping Cart</span></div><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/Online_shop_system" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a><button class="project-details" type="button" data-project="online" data-bs-toggle="modal" data-bs-target="#projectModal">View project details <i class="bi bi-arrow-right"></i></button></div>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4 project-item reveal" data-category="systems">
+            <article class="project-card h-100">
+              <div class="project-art art-traffic"><span class="project-number">PROJECT / 06</span><div class="traffic-light-graphic" aria-hidden="true"><span></span><span></span><span></span></div></div>
+              <div class="project-content"><div class="project-topline"><span class="project-category">EMBEDDED SYSTEM</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></div><h3>Traffic Light &amp; Sound System</h3><p>A microprocessor-based traffic control system involving timing logic, circuit design, hardware testing, and debugging.</p><div class="tag-list"><span>Microprocessors</span><span>Digital Logic</span><span>Hardware</span></div><button class="project-details" type="button" data-project="traffic" data-bs-toggle="modal" data-bs-target="#projectModal">View project details <i class="bi bi-arrow-right"></i></button></div>
+            </article>
+          </div>        </div>
+        <div class="projects-note reveal"><i class="bi bi-github" aria-hidden="true"></i> GitHub repositories — source code:</div>
+        <div class="repository-grid reveal" aria-label="Public GitHub repositories">
+          <article class="repository-card"><strong>Homepage-Design</strong><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/Homepage-Design" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></article>
+          <article class="repository-card"><strong>Old-Portfolio</strong><a class="project-source" href="https://github.com/sadmansakibmahin2002-cyber/Old-Portfolio" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source code <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container site-container">
+        <div class="row gy-4 align-items-end mb-4 mb-lg-5">
+          <div class="col-lg-7 reveal"><p class="section-kicker"><span>03</span> / TECHNICAL TOOLKIT</p><h2 class="section-title" id="skills-title">Tools I use to <span class="gradient-text">make things happen.</span></h2></div>
+          <div class="col-lg-5 reveal"><p class="section-subtitle mb-0">Languages, web technologies, databases and tools for building and supporting practical applications.</p></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3 reveal"><div class="skill-card h-100"><div class="skill-icon"><i class="bi bi-braces"></i></div><h3>Languages</h3><p>Programming fundamentals and application logic.</p><div class="skill-tags"><span>PHP</span><span>Python</span><span>JavaScript</span><span>Java</span><span>C</span><span>C++</span><span>C#</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="skill-card h-100"><div class="skill-icon"><i class="bi bi-window-sidebar"></i></div><h3>Frontend</h3><p>Responsive interfaces for the modern web.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="skill-card h-100"><div class="skill-icon"><i class="bi bi-hdd-stack"></i></div><h3>Backend &amp; Data</h3><p>Server-side development and data management.</p><div class="skill-tags"><span>PHP</span><span>MySQL</span><span>Database Design</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="skill-card h-100"><div class="skill-icon"><i class="bi bi-tools"></i></div><h3>Tools</h3><p>Development environments and productivity software.</p><div class="skill-tags"><span>GitHub</span><span>VS Code</span><span>XAMPP</span><span>Code::Blocks</span><span>Excel</span><span>PowerPoint</span><span>Word</span></div></div></div>
+        </div>
+        <div class="skills-bottom reveal"><span><i class="bi bi-chat-square-text"></i> LANGUAGES SPOKEN</span><span class="spoken-language">Bangla <small>Fluent</small></span><span class="spoken-language">English <small>Fluent</small></span></div>
+      </div>
+    </section>
+
+    <!-- Experience and education -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container site-container">
+        <div class="row align-items-end section-heading-row gy-4">
+          <div class="col-lg-7 reveal"><p class="section-kicker"><span>04</span> / EXPERIENCE &amp; EDUCATION</p><h2 class="section-title" id="experience-title">Learning by building.<br><span class="gradient-text">Growing through research.</span></h2></div>
+          <div class="col-lg-5 reveal"><p class="section-subtitle mb-0">Software development, research communication and computer science education.</p></div>
+        </div>
+        <div class="row g-4 mt-1">
+          <div class="col-lg-7 reveal">
+            <h3 class="timeline-heading"><i class="bi bi-briefcase"></i> Professional experience</h3>
+            <div class="timeline">
+              <article class="timeline-item"><span class="timeline-marker"></span><p class="timeline-date">OCT 2026 — PRESENT</p><h4>Research Assistant Intern</h4><p class="timeline-org">Brilliancy Research</p><p>Contribute to research and help make research findings clear and accessible.</p></article>
+              <article class="timeline-item"><span class="timeline-marker"></span><p class="timeline-date">4 MONTHS</p><h4>Software Developer Intern</h4><p class="timeline-org">Softdeft · Tongi, Gazipur</p><p>Built PHP/MySQL application features including login and profile workflows, and contributed to debugging and testing.</p></article>
+            </div>
+            <div class="community-panel reveal"><div class="community-icon"><i class="bi bi-people"></i></div><div><h4>Community involvement</h4><p>General member of IUBAT IT Society and IUBAT Rotaract Club.</p></div></div>
+          </div>
+          <div class="col-lg-5 reveal">
+            <div class="education-panel" id="education">
+              <h3 class="timeline-heading"><i class="bi bi-mortarboard"></i> Education</h3>
+              <article class="education-item"><h4>MSc in Computer Science &amp; Engineering</h4><p>Jahangirnagar University</p><span class="education-meta">SEPT 2026 — PRESENT</span></article>
+              <article class="education-item"><h4>BSc in Computer Science &amp; Engineering</h4><p>IUBAT — International University of Business Agriculture and Technology</p><span class="education-meta">CGPA 3.68 / 4.00</span></article>
+              <article class="education-item"><h4>Higher Secondary Certificate</h4><p>Safiuddin Sarker Academy and College · 2020</p><span class="education-meta">GPA 5.00 / 5.00</span></article>
+              <article class="education-item"><h4>Secondary School Certificate</h4><p>Narsingdi Ideal High School · 2018</p><span class="education-meta">GPA 4.78 / 5.00</span></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="section section-alt" id="research" aria-labelledby="research-title">
+      <div class="container site-container">
+        <div class="row align-items-end section-heading-row gy-4">
+          <div class="col-lg-7 reveal"><p class="section-kicker"><span>05</span> / RESEARCH &amp; PUBLICATIONS</p><h2 class="section-title" id="research-title">Asking better questions.<br><span class="gradient-text">Finding meaningful answers.</span></h2></div>
+          <div class="col-lg-5 reveal"><p class="section-subtitle mb-0">Published research and undergraduate work in explainable machine learning.</p></div>
+        </div>
+        <div class="row g-4 mt-1">
+          <div class="col-lg-7 reveal"><article class="research-card h-100">
+            <div class="research-card-header"><span class="research-badge"><i class="bi bi-journal-richtext"></i> PEER-REVIEWED PAPER</span><span class="research-year">2025</span></div>
+            <h3>An Explainable Machine Learning Approach to Multiclass Diabetes Risk Assessment</h3>
+            <p class="research-venue">2025 IEEE International Conference on Computer and Information Technology (ICCIT)</p>
+            <p>Evaluated eight classifiers for multiclass diabetes risk assessment. Random Forest and XGBoost each reached 98.11% accuracy on the reported test data; SHAP, PDP and TreeInterpreter were used to examine model behavior. Results are specific to the study dataset.</p>
+            <div class="research-authors"><span>Authors</span>Sharmin Sultana Akhi, A.S.M. Shakil Ahamed, Md. Rana Miah, Md. Sadman Sakib Mahin and Md. Samiul Alom.</div>
+            <a class="research-link" href="https://ieeexplore.ieee.org/document/11491480" target="_blank" rel="noopener noreferrer">Read the IEEE paper <i class="bi bi-arrow-up-right"></i></a>
+            <p class="publication-doi">DOI: 10.1109/ICCIT68739.2025.1149148</p>
+          </article></div>
+          <div class="col-lg-5 reveal"><article class="research-card research-thesis h-100">
+            <div class="research-card-header"><span class="research-badge badge-secondary"><i class="bi bi-cpu"></i> UNDERGRADUATE THESIS</span><span class="research-year"><i class="bi bi-diagram-3"></i></span></div>
+            <h3>Anomaly Detection in IoT using Machine Learning</h3>
+            <p>Investigated machine learning methods to identify abnormal activities and potential security threats in Internet of Things networks.</p>
+            <div class="thesis-points"><span><i class="bi bi-check2"></i> Network behavior analysis</span><span><i class="bi bi-check2"></i> Anomaly identification</span><span><i class="bi bi-check2"></i> IoT security</span></div>
+            <span class="research-footnote">Undergraduate research project</span>
+          </article></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->    <!-- Contact -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container site-container">
+        <div class="contact-shell reveal">
+          <div class="contact-decoration" aria-hidden="true"></div>
+          <div class="row g-4 g-xl-5 position-relative">
+            <div class="col-xl-6">
+              <p class="section-kicker"><span>06</span> / GET IN TOUCH</p>
+              <h2 class="section-title" id="contact-title">Have an idea?<br><span class="gradient-text">Let's connect.</span></h2>
+              <p class="contact-description">Whether it's a development project, a research discussion, or a professional opportunity, I'd be happy to hear from you.</p>
+              <div class="contact-info">
+                <a href="mailto:sadmansakibmahin2002@gmail.com" class="contact-link"><span class="contact-link-icon"><i class="bi bi-envelope"></i></span><span><small>EMAIL ME</small><strong>sadmansakibmahin2002@gmail.com</strong></span><i class="bi bi-arrow-up-right contact-arrow"></i></a>
+                <a href="https://github.com/sadmansakibmahin2002-cyber" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-link-icon"><i class="bi bi-github"></i></span><span><small>FIND MY WORK</small><strong>GitHub Profile</strong></span><i class="bi bi-arrow-up-right contact-arrow"></i></a>
+                <a href="tel:+8801581939413" class="contact-link"><span class="contact-link-icon"><i class="bi bi-telephone"></i></span><span><small>CALL ME</small><strong>+880 1581-939413</strong></span><i class="bi bi-arrow-up-right contact-arrow"></i></a>
+                <a href="https://www.linkedin.com/in/sadman-sakib-26762a378/" target="_blank" rel="noopener noreferrer" class="contact-link"><span class="contact-link-icon"><i class="bi bi-linkedin"></i></span><span><small>CONNECT</small><strong>LinkedIn Profile</strong></span><i class="bi bi-arrow-up-right contact-arrow"></i></a>
+                <div class="contact-link contact-location"><span class="contact-link-icon"><i class="bi bi-geo-alt"></i></span><span><small>LOCATION</small><strong>Uttara, Dhaka, Bangladesh</strong></span></div>
+              </div>
+              <button class="copy-email" id="copyEmail" type="button"><i class="bi bi-copy"></i> Copy email address</button>
+              <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+            </div>
+            <div class="col-xl-6">
+              <div class="contact-form-card">
+                <div class="form-card-heading"><div><h3>Send a message</h3><p>Send securely from this page—no email app needed.</p></div><i class="bi bi-send"></i></div>
+                <form id="contactForm" class="needs-validation" method="POST" action="https://formsubmit.co/sadmansakibmahin2002@gmail.com">
+                  <input type="hidden" name="_subject" id="contactNotificationSubject" value="New message from portfolio">
+                  <input type="hidden" name="_template" value="table">
+                  <div class="form-honeypot" aria-hidden="true"><label for="contactWebsite">Leave this field empty</label><input type="text" id="contactWebsite" name="_honey" tabindex="-1" autocomplete="off"></div>
+                  <div class="row g-3">
+                    <div class="col-sm-6"><label for="contactName" class="form-label">Your name <span>*</span></label><input class="form-control custom-input" id="contactName" name="name" autocomplete="name" type="text" placeholder="Your name" required minlength="2"><div class="invalid-feedback">Please enter your name (at least 2 characters).</div></div>
+                    <div class="col-sm-6"><label for="contactEmail" class="form-label">Your email <span>*</span></label><input class="form-control custom-input" id="contactEmail" name="email" autocomplete="email" type="email" placeholder="you@example.com" required><div class="invalid-feedback">Please enter a valid email address.</div></div>
+                    <div class="col-12"><label for="contactSubject" class="form-label">Subject <span>*</span></label><input class="form-control custom-input" id="contactSubject" name="subject" type="text" maxlength="120" placeholder="What's this about?" required></div>
+                    <div class="col-12"><label for="contactMessage" class="form-label">Message <span>*</span></label><textarea class="form-control custom-input" id="contactMessage" name="message" rows="5" maxlength="5000" placeholder="Tell me a little about your idea..." required minlength="10"></textarea><div class="invalid-feedback">Please write at least 10 characters.</div></div>
+                    <div class="col-12"><button type="submit" id="contactSubmit" class="btn btn-accent btn-main w-100"><span id="contactSubmitLabel">Send message</span> <i class="bi bi-send" aria-hidden="true"></i></button></div>
+                  </div>
+                </form>
+                <p class="form-disclaimer"><i class="bi bi-shield-check"></i> Your message is handled by FormSubmit, a third-party email delivery service. It will be submitted directly; no email app or draft is required.</p>
+                <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-container">
+      <div class="row align-items-center gy-3">
+        <div class="col-md-4"><a href="#home" class="footer-brand" aria-label="Back to top">SM<span>.</span></a><span class="footer-tagline">Full-stack development · Applied machine learning</span></div>
+        <div class="col-md-4 text-md-center"><p class="footer-copy">© <span id="currentYear">2026</span> Md Sadman Sakib Mahin.</p></div>
+        <div class="col-md-4"><div class="footer-links"><a href="#projects">Projects</a><a href="https://github.com/sadmansakibmahin2002-cyber" target="_blank" rel="noopener noreferrer">GitHub <i class="bi bi-arrow-up-right"></i></a><a href="#contact">Contact</a></div></div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Accessible, reusable Bootstrap modal for project details -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content project-modal-content">
+        <div class="modal-header"><div><span id="projectModalCategory" class="modal-eyebrow"></span><h2 class="modal-title" id="projectModalTitle"></h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close project details"></button></div>
+        <div class="modal-body"><p id="projectModalDescription" class="modal-description"></p><h3 class="modal-list-title">Key features &amp; contributions</h3><ul id="projectModalFeatures" class="modal-features"></ul><h3 class="modal-list-title">Technologies / Concepts</h3><div id="projectModalTech" class="tag-list"></div></div>
+        <div class="modal-footer"><a id="projectModalSource" class="btn btn-accent" target="_blank" rel="noopener noreferrer" hidden>See source code <i class="bi bi-github"></i></a><button type="button" class="btn btn-outline-custom" data-bs-dismiss="modal">Close details <i class="bi bi-x-lg"></i></button></div>
+      </div>
+    </div>
+  </div>
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>
